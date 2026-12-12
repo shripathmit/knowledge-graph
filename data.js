@@ -66,6 +66,7 @@ const GRAPH_DATA = {
     { id: "kvpy", title: "KVPY Fellowship — Young Scientist, Engineering", type: "recognition", date: "2005–2009", url: "/human#more" },
     { id: "rice-leadership", title: "Engineering Leadership Development — Rice University", type: "recognition", date: "2018", url: "/human#more", summary: "Four courses: leadership development for engineers, high-performing teams, relationship management, self-awareness." },
     { id: "media", title: "Press: CNN Business, CNET, About Amazon India", type: "recognition", date: null, url: "/human#more", summary: "Alexa celebrity voice features, Hey Disney, and the Amitabh Bachchan voice partnership." },
+    { id: "patent-us12825290", title: "U.S. Patent 12,825,290 B1, Virtual assistant monitoring", type: "recognition", date: "Dec 2026", url: "/human#work", summary: "Granted Dec 8, 2026, assigned to Amazon Technologies. Catches a virtual assistant answering as the wrong assistant or in the wrong voice, saves the request, and helps fix it." },
 
     // Recurring themes / skills
     { id: "skill-multiagent", title: "Multi-agent systems", type: "skill", date: null, url: null },
@@ -168,6 +169,7 @@ const GRAPH_DATA = {
     { source: "amzn-retail", target: "rice-leadership", type: "related", reason: "Rice University's engineering leadership courses were taken in 2018, during the Retail manager role." },
     { source: "rice-leadership", target: "skill-leadership", type: "related", reason: "Formal leadership training alongside building and running teams." },
     { source: "alexa-mas", target: "media", type: "related", reason: "The celebrity voice features were covered by CNN Business, CNET, and About Amazon India." },
+    { source: "amzn-alexa-sr-mgr", target: "patent-us12825290", type: "delivered", reason: "Co-invented at Alexa and filed Aug 21, 2023; granted Dec 8, 2026 as U.S. Patent 12,825,290 B1, assigned to Amazon Technologies." },
     { source: "klabs-outr", target: "skill-governance", type: "related", reason: "Nothing sends without approval, and each draft shows its evidence beside it, so approving is a judgment rather than a rubber stamp." },
     { source: "klabs-voice", target: "klabs-aura", type: "related", reason: "Both answer questions in a cloned voice: Ask me anything answers only from a curated knowledge base, Aura retrieves with BM25 and answers with Claude." },
     { source: "klabs-kg", target: "klabs-time", type: "related", reason: "A third view of the same facts, after the machine-readable profile and the time travel page." },
